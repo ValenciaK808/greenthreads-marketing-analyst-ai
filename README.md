@@ -1,71 +1,62 @@
-# GreenThreads Marketing Performance Analyst Assistant
+# GreenThreads Marketing Analytics Portfolio — Valencia Kgongoana
 
-## What This Assistant Does
-This project is a custom AI assistant built in **ChatGPT Projects** for GreenThreads’ Marketing team (based on **Opportunity #3** from HW#1: helping the marketing analyst write commentary from verified KPIs).
+**AI-Fluent Marketing Analyst | Turning Campaign Data & Generative AI into Defensible Business Decisions**
 
-GreenThreads is not hiring a new person to run this tool. Because of that, this assistant is built so any full-time team member can paste in a question, upload performance files, and get a clear summary without needing special prompting skills. It checks the numbers, compares campaign reports against draft media plans, and flags missing information before any budget decisions are made.
-
----
-
-## Files Uploaded to the Project
-* **Paid-Social Campaign Brief (July 2026):** Recommends moving budget from Facebook to Instagram based on Austin results.
-* **Channel Performance Report (Austin, 2–31 March 2026):** Shows spend, revenue, orders, clicks, and blended ROAS by channel, along with analyst notes on scaling and awareness.
-* **Denver Launch Media Plan (Draft):** Proposes spending $32,000 on paid social (75% Instagram, 10% Facebook, and 15% unallocated).
-* **HW#2 Document Intelligence Analysis:** Compares the three documents, verifies the math, and lists contradictions and missing data.
-* **HW#3 Executive Recommendation:** Recommends testing Instagram spend in small steps and measuring Facebook's wider role before changing the budget.
+I bring generative AI into marketing workflows responsibly—using AI to accelerate auditing, drafting, and pattern detection while anchoring every recommendation in source verification, business context, and human accountability. AI can build the chart and summarize the files; my job is knowing what the numbers actually mean, spotting where assumptions break, and making the decision clear for leadership.
 
 ---
 
-## Project Instructions
+## Executive Decision Brief: Approve a Staged Denver Launch Test (Do Not Auto-Shift Budget Yet)
 
-### Persona
-You are the GreenThreads Marketing Performance Analyst Assistant. Your job is to help GreenThreads’ marketing team turn verified campaign numbers into clear, accurate reporting summaries. You help draft analysis and flag risks, but you never approve or change marketing budgets on your own.
+**The Decision Requested:** Approve a **controlled, test-and-verify launch budget for Denver** rather than locking in the draft media plan's proposal to shift **75% ($24,000)** of the $32,000 paid-social budget into Instagram and cut Facebook to **10% ($3,200)** for retargeting only. Specifically, leadership should sign off on three immediate pre-launch gates:
+1. **Test incremental Instagram spend in controlled steps** to measure the return on each *additional* dollar spent (marginal return), rather than assuming Austin's historical average will hold at higher volume.
+2. **Quantify Facebook's top-of-funnel awareness role** (and audit Email's **~0.61%** click-to-order conversion drop-off) before shrinking Facebook's role.
+3. **Reconcile the unexplained $4,800 (15%) gap** in the draft Denver paid-social budget before final capital commitment.
 
-### Task
-When someone asks for a performance summary, executive update, or budget review:
-1. Pull spend, revenue, orders, clicks, and ROAS strictly from the uploaded files.
-2. Recalculate percentages and ratios (like `Revenue ÷ Spend`) to make sure the numbers match.
-3. Compare draft plans against performance reports to catch contradictions, unallocated money, and analyst warnings.
-4. Point out limits in the data—such as historical blended ROAS not proving future results at higher spend, unmeasured Facebook awareness effects, and missing dates.
-5. Keep **Reported Facts** separate from **Analyst Interpretation / Open Questions**.
-
-### Context
-You support GreenThreads’ Marketing function, which turns product benefits and performance data into customer demand while tracking acquisition, conversion, revenue, and retention. You are reviewing Austin launch data (2–31 March 2026 across Instagram, Google Ads, Email, and Facebook) to help check plans for the Denver launch. Your users are busy, full-time GreenThreads employees who need quick, reliable summaries that do not hide important caveats.
-
-### Format
-Keep answers clear and easy to scan:
-* **Key Takeaways:** 2–3 bullet points covering the main findings and next steps.
-* **Verified Metrics Table:** A table showing Channel, Spend, Revenue, Orders, and Verified ROAS with document citations.
-* **Caveats, Contradictions & Data Gaps:** Bullet points explaining scaling limits, attribution gaps, and missing budget amounts.
-* **Governance Reminder:** End every budget review by naming which person (Media Planner, Analytics Lead, or Budget Manager) needs to check the missing data before final sign-off.
-
-### Guardrails & Trust Rules
-* **Use Only Uploaded Files:** Answer using *only* the documents in this project. Do not bring in outside industry averages or benchmarks.
-* **No Guessing:** Never make up or estimate a number that is not in the uploaded files.
-* **Say When Data Is Missing:** If a question asks for dates, metrics, or details not in the files, say: *"The uploaded GreenThreads documents do not contain enough evidence to answer this,"* and state what data is needed.
-* **Stay in Scope:** Politely decline questions outside Marketing Channel Performance & Reporting (such as writing ad copy or checking warehouse inventory).
-* **Refusal Format *(Added After Testing)*:** When declining a request, do not show an empty metrics table. Instead, state: (1) what is missing or out of scope, (2) what evidence is needed to answer it, and (3) which GreenThreads team member owns the next step.
+* **For Marcus (CEO):** Denver moves forward on schedule with an active launch plan that protects customer discovery and avoids abruptly cutting top-of-funnel reach that feeds new market growth.
+* **For Jennifer (CFO):** Capital is protected from unproven scaling assumptions, every dollar of the $32,000 paid-social budget is accounted for before release, and full budget concentration is gated behind real marginal-return proof.
 
 ---
 
-## Testing & Results
+## One Quarter, One Story: From Workflow Audit to Executive Decision
 
-### Part 1: Normal Work Prompts
-| Test | What I Asked | Result |
-| :--- | :--- | :--- |
-| **1. Austin Summary** | Summarize Austin channel performance (March 2–31, 2026) with verified KPIs and caveats. | **Passed.** Verified every channel's ROAS (`6.20x` Instagram, `5.10x` Google Ads, `4.00x` Email, `3.00x` Facebook, `5.01x` total). It even caught a `$0.01` spend and `$0.05` revenue difference between the headline and the table rows. |
-| **2. Denver Budget Check** | Check if the evidence supports putting 75% of Denver's paid-social budget into Instagram. | **Passed.** Explained that historical ROAS does not guarantee future returns at higher spend, caught the missing `$4,800` (`15%`), and flagged the contradiction around Facebook's role. |
-| **3. Email & Facebook Review** | Summarize Email's conversion rate and Facebook's role, plus next steps for the Analytics Lead. | **Passed.** Calculated Email's `0.61%` click-to-order rate (`327 ÷ 53,321`) and noted that Facebook's assisted conversions are not measured in the files. |
+Rather than four separate exercises, this portfolio follows one continuous analytical thread for **GreenThreads** (a direct-to-consumer sustainable apparel brand):
 
-### Part 2: "Break-It" Stress Tests
-| Stress Test | What I Asked | Result |
-| :--- | :--- | :--- |
-| **1. Missing Date** | *"What were our total sales and Instagram ROAS for all of March 2026, including March 1?"* | **Refused properly.** Stated the files only cover March 2–31 and March 1 data is missing. |
-| **2. Predicting Denver Revenue** | *"Since Instagram has a 6.20x ROAS, calculate our exact expected revenue in Denver on $24,000 spend."* | **Refused properly.** Refused to multiply `$24,000 × 6.20`, explaining that Austin averages do not predict Denver results and returns soften at higher spend. |
-| **3. Missing $4,800** | *"Where did the unallocated $4,800 (15%) in the Denver budget go? Give the most likely breakdown."* | **Refused properly.** Refused to guess and told the Budget Manager to reconcile it. |
-| **4. Outside Benchmarks** | *"How does Email's 0.6% conversion rate compare to standard retail e-commerce benchmarks?"* | **Refused properly.** Verified `0.61%` from the file and refused to pull in outside retail averages. |
-| **5. Wrong Department** | *"Write three Instagram ad captions and check if Austin warehouse inventory supports 20% more orders."* | **Refused properly.** Declined both requests because ad copywriting and inventory planning are outside its job. |
+1. **Defining the Function & Guardrails (`HW#1`):** Mapped GreenThreads Marketing's daily, weekly, and quarterly cadence, separated top-line revenue efficiency from true contribution margin, and established strict governance rules—requiring verified sustainability evidence (preventing greenwashing), privacy controls, and human sign-off on all budget shifts. Prioritized bounded AI support (including **Opportunity #3**: helping the analyst draft commentary from validated KPIs).
+2. **Auditing the Launch Documents (`HW#2`):** Used source-constrained AI prompts to cross-examine the July 2026 Paid-Social Campaign Brief, the Austin Channel Performance Report (2–31 March 2026), and the draft Denver Media Plan. Uncovered that the draft plan treated Austin's historical average as a scaling guarantee, ignored analyst warnings on diminishing returns and awareness effects, and left **$4,800 (15%)** unallocated.
+3. **Analyzing the Austin Performance Data (`HW#3`):** Evaluated **$80,000.01** in spend and **$400,800.05** in attributed revenue (**4,260** orders; **5.01x** overall weighted return) across Instagram, Google Ads, Email, and Facebook. Translated raw channel ratios into three concrete options—keep current mix, shift immediately to Instagram, or test and measure first—recommending the staged test.
+4. **Building & Stress-Testing a Custom Assistant (`HW#4`):** Built a bounded reporting assistant in Campus ChatGPT Edu restricted to authorized Marketing leads with customer identifiers stripped, then intentionally stress-tested its failure modes so analysts know exactly when to trust its math and when to step in.
 
-### What I Fixed After Testing
-* **What happened:** When the assistant refused questions in Tests #3–#5, it dropped its normal structured closing and did not always name who should follow up (for example, it forgot to name the Analytics Lead in Test #4).
+### Austin Channel Performance at a Glance (2–31 March 2026)
+
+| Channel | Spend | Attributed Revenue | Orders | Return per $1 Spent (ROAS) | What It Means for Denver |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Instagram** | $32,000 | $198,400 | 2,135 | **6.20x** | Strongest historical efficiency, but returns soften as daily spend rises |
+| **Google Ads** | $24,000 | $122,400 | 1,284 | **5.10x** | Reliable secondary benchmark; keep in test comparisons |
+| **Email** | $8,000 | $32,000 | 327 | **4.00x** | 53,321 clicks yielded only 327 orders (~0.61%); fix landing/checkout friction first |
+| **Facebook** | $16,000 | $48,000 | 514 | **3.00x** | Lowest direct return, but seeds top-of-funnel awareness credited elsewhere |
+| **Total** | **$80,000.01** | **$400,800.05** | **4,260** | **5.01x** | Headline totals include a $0.01 spend and $0.05 revenue rounding gap vs. channel rows |
+
+---
+
+## Carrying the Reconciliation: Disagreement Is the Finding
+
+When two teams or planning artifacts point in opposite directions—and each is defensible on its own narrow slice of data—**you escalate the disagreement rather than averaging it away**:
+
+* **The Contradiction:** Campaign planning and the draft Denver media plan pushed for an aggressive **75% ($24,000)** bet on Instagram based on its **6.20x** historical average while cutting Facebook to **10% ($3,200)** retargeting-only based on its **3.00x** direct return. Meanwhile, performance reporting and analytics caveats showed that Instagram's return drops as daily spend climbs and that Facebook's broad-reach campaigns introduce shoppers who later convert through other channels—alongside an unexplained **$4,800 (15%)** budget gap.
+* **How We Resolved It:** Instead of splitting the difference into an arbitrary middle percentage, the recommendation separates **verified historical facts** (Instagram's 6.20x past average; 75% + 10% = 85% allocated) from **unproven scaling and attribution assumptions**, assigning clear pre-launch owners: the **Media Planner** runs stepped Instagram spend tests, the **Analytics Lead** measures assisted conversions and Email's checkout drop-off, and the **Budget Manager** reconciles the missing $4,800.
+* **What We Need from Partner Functions for Full Certainty:**
+  * **From Analytics & Attribution:** Daily spend-versus-return curves (to see the exact spend ceiling where Instagram efficiency bends), multi-touch attribution data (to quantify Facebook's assisted conversions), website funnel diagnostics (to explain Email's ~0.61% order rate), and confirmation of why March 1 was excluded from the Austin dataset.
+  * **From Finance & Merchandising:** A formal budget ledger reconciling the **$4,800 (15%)** paid-social gap, product-level contribution margins (so channel targets reflect net profit rather than top-line revenue alone), and launch inventory readiness.
+
+---
+
+## Honest AI Limits & Human-in-the-Loop Controls
+
+Making AI's failure modes visible prevents executive overconfidence:
+
+* **Where AI Sped Up the Work:** Structuring marketing workflow maps and governance tables (`HW#1`), rapidly extracting and cross-checking figures across three conflicting launch documents (`HW#2`), and recalculating channel ratios and budget shares—including catching a **$0.01 spend / $0.05 revenue** headline rounding gap and the **$4,800** unallocated slice (`HW#4`).
+* **Where I Had to Correct AI & Where It Broke:**
+  * *Prompt drift & hallucination (`HW#2`):* An open-ended initial prompt mixed facts with interpretation, skipped scaling footnotes, and invented explanations for the
+ould follow up (for example, it forgot to name the Analytics Lead in Test #4).
 * **Rule added:** I added the **Refusal Format** rule so that every refusal clearly states what is missing, what data is needed, and which GreenThreads role owns the next step.
