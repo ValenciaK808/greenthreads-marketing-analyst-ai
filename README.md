@@ -1,6 +1,6 @@
 # GreenThreads Marketing Analytics Portfolio — Valencia Kgongoana
 
-**AI-Fluent Marketing Analyst | Turning Campaign Data & Generative AI into Defensible Business Decisions**
+**AI-Fluent External Marketing Analytics Consultant | Turning Campaign Data & Generative AI into Defensible Business Decisions**
 
 I bring generative AI into marketing workflows responsibly—using AI to accelerate auditing, drafting, and pattern detection while anchoring every recommendation in source verification, business context, and human accountability. AI can build the chart and summarize the files; my job is knowing what the numbers actually mean, spotting where assumptions break, and making the decision clear for leadership.
 
